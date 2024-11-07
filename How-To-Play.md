@@ -1,4 +1,9 @@
-### How to play
+## How to play
+
+### Taking Turns
+Each turn you will be offered several options based on items and skills you have available to you. Some skills are
+based on your [[ancestry|Ancestries]] or [[class|Classes]], others require you to have certain items in your inventory,
+such as a potion or torch.
 
 ### Encounters
 Encounters are fought in rounds.
@@ -7,6 +12,7 @@ Encounters are fought in rounds.
 3. After each character takes their turn, the round ends and the next round begins at the top of the initiative order.
 
 > [!IMPORTANT]
-> Damage is calculated and resolved immediately. When a character's health drops to 0, they fall down and are removed from combat. \
+> Damage is calculated and resolved immediately. When a character's health drops to 0, they fall down and
+> are removed from combat. \
 > If the player's health drops to 0, the game is over.
 

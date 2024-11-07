@@ -13,7 +13,7 @@ three hours of Work-Based Learning.
 
 ### Table of Contents
 1. [Introduction](Home.md)
-2. [Character Creation](characterCreation.md)
+2. [Character Creation](characterCreation)
    - [Ability Scores](abilityScores.md)
    - [Ancestries](ancestries.md)
    - [Backgrounds](backgrounds.md)

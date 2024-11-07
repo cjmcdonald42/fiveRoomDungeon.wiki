@@ -5,6 +5,10 @@ Each turn you will be offered several options based on items and skills you have
 based on your [[ancestry|Ancestries]] or [[class|Classes]], others require you to have certain items in your inventory,
 such as a potion or torch.
 
+### Skills
+Some challenges will require a skill check. This is a d20 + your [[ability score|Ability-Scores]] bonus. You will have
+to beat a set difficulty class or the roll.
+
 ### Encounters
 Encounters are fought in rounds.
 1. Determine Initiative by rolling d20+WIS. Highest roll goes first.

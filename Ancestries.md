@@ -11,7 +11,7 @@ How fast you can move in a turn
 **Health** \
 A measure of your relative hardiness and stamina. When your health goes down to zero, you fall down.
 
-## There are three common ancestries in the Realm of Foulfur
+## There are three common ancestries in the Realm of Foulfest
 
 ### **You can be an Elf**
 Elves are a tall, long-lived people with a strong tradition of art and magic. As an ancient people, elves have seen 

@@ -13,19 +13,6 @@ A measure of your relative hardiness and stamina. When your health goes down to 
 
 ## There are three common ancestries in the Realm of Foulfest
 
-### **You can be an Elf**
-Elves are a tall, long-lived people with a strong tradition of art and magic. As an ancient people, elves have seen 
-great change and have the perspective that can come only from watching the arc of history. Elves value kindness, 
-intellect, and beauty, with many elves striving to improve their manners, appearance, and culture. Their studies 
-delve into a level of detail that most shorter-lived peoples find excessive or inefficient.
-
-If you want a character who is magical, mystical, and mysterious, you should play an elf.
-
-As an Elf, you take a penalty to Strength. You boost your Dexterity or your Intelligence. You get one Free Boost.
-Your Speed is 30 feet per round and you start with 6 Health.
-
----
-
 ### **You can be a Dwarf**
 Dwarves are a short, stocky people who are often stubborn, fierce, and devoted. Dwarves have a well-earned reputation
 as a stoic and stern people, but they also have an unbridled zeal and deeply value artisanship. To a stranger, they
@@ -37,6 +24,19 @@ toughness and deep wisdom, you should play a dwarf.
 
 As a Dwarf, you take a penalty to Charisma. You boost your Constitution and Strength. You get one Free Boost.
 Your Speed is 20 feet per round and you start with 10 Health.
+
+---
+
+### **You can be an Elf**
+Elves are a tall, long-lived people with a strong tradition of art and magic. As an ancient people, elves have seen 
+great change and have the perspective that can come only from watching the arc of history. Elves value kindness, 
+intellect, and beauty, with many elves striving to improve their manners, appearance, and culture. Their studies 
+delve into a level of detail that most shorter-lived peoples find excessive or inefficient.
+
+If you want a character who is magical, mystical, and mysterious, you should play an elf.
+
+As an Elf, you take a penalty to Strength. You boost your Dexterity or your Intelligence. You get one Free Boost.
+Your Speed is 30 feet per round and you start with 6 Health.
 
 ---
 
@@ -55,3 +55,9 @@ reason than because they can.
 
 If you want a character who can be just about anything, you should play a human. Human's get two free boosts which
 you can use on any trait you like. Your Speed is 25 feet per round and you start with 8 Health.
+
+
+---
+[[Up next: Backgrounds|Backgrounds]]
+[[Return to Character Creation|Character-Creation]]
+[[Return Home|Home]]

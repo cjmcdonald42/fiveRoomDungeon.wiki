@@ -41,3 +41,8 @@ While every rogue follows a unique path, the one thing you all share is the brea
 
 A Rogue gets a boost to Dexterity
 
+
+---
+[[Up next: How to play]]
+[[Return to Character Creation|Character-Creation]]
+[[Return Home|Home]]

@@ -8,3 +8,11 @@ How old is your character?
 
 You will choose an [[Ancestry|Ancestries]] a [[Background|Backgrounds]]] and a [[Class|Classes]] next to build your 
 [[ability scores|Ability-Scores]] and determine your options when problem-solving.
+
+Your character's identity will be shaped by the choices you make. Your character may share some traits with you,
+the player or may be someone completely different - it's up to you!
+
+
+---
+[[Up next: Ability Scores|Ability-Scores]]
+[[Return Home|Home]]

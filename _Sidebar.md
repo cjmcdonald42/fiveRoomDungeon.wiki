@@ -5,5 +5,4 @@
    - [[Ancestries|Ancestries]]
    - [[Backgrounds|Backgrounds]]
    - [[Classes|Classes]]
-2. [[How to play]]
-
+3. [[How to play]]

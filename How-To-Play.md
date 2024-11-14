@@ -20,3 +20,7 @@ Encounters are fought in rounds.
 > are removed from combat. \
 > If the player's health drops to 0, the game is over.
 
+
+---
+[[Return to Character Creation|Character-Creation]]
+[[Return Home|Home]]

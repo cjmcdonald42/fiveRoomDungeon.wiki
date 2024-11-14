@@ -25,3 +25,8 @@ hidden things and resist mental effects.
 ### **Charisma**
 Charisma measures your character's personal magnetism and strength of personality. A high Charisma modifier helps \
 you build relationships and influence the thoughts and moods of others with social skills.
+
+
+---
+[[Up next: Ancestries|Ancestries]]
+[[Return Home|Home]]

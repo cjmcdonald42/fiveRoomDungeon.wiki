@@ -43,6 +43,6 @@ A Rogue gets a boost to Dexterity
 
 
 ---
-[[Up next: How to play]]
-[[Return to Character Creation|Character-Creation]]
+[[Up next: How to play]] \
+[[Return to Character Creation|Character-Creation]] \
 [[Return Home|Home]]

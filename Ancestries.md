@@ -58,6 +58,6 @@ you can use on any trait you like. Your Speed is 25 feet per round and you start
 
 
 ---
-[[Up next: Backgrounds|Backgrounds]]
-[[Return to Character Creation|Character-Creation]]
+[[Up next: Backgrounds|Backgrounds]] \
+[[Return to Character Creation|Character-Creation]] \
 [[Return Home|Home]]

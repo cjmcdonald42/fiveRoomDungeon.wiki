@@ -69,6 +69,6 @@ As a Warrior, you get a boost to your Strength and one free boost.
 
 
 ---
-[[Up next: Classes|Classes]]
-[[Return to Character Creation|Character-Creation]]
+[[Up next: Classes|Classes]] \
+[[Return to Character Creation|Character-Creation]] \
 [[Return Home|Home]]

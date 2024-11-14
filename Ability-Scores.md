@@ -28,5 +28,5 @@ you build relationships and influence the thoughts and moods of others with soci
 
 
 ---
-[[Up next: Ancestries|Ancestries]]
+[[Up next: Ancestries|Ancestries]] \
 [[Return Home|Home]]

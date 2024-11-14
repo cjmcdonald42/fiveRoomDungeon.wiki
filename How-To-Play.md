@@ -22,5 +22,5 @@ Encounters are fought in rounds.
 
 
 ---
-[[Return to Character Creation|Character-Creation]]
+[[Return to Character Creation|Character-Creation]] \
 [[Return Home|Home]]

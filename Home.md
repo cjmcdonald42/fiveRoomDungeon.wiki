@@ -1,6 +1,6 @@
 ## The Foulfest Caves
 A Five Room Dungeon written by Charles J McDonald, cmcdonald@woonsocketschool.com
-![owlbearStuffed.png](../assets/owlbearStuffed.png)
+![Foulfur](/assets/owlbearStuffed.jpg)
 
 > _Come, young adventurer, sit closer and I will tell you of the Foulfest Caves._ \
 Traveling merchants often describe seeing caves in the cliffs south of town as they ride up from the village of

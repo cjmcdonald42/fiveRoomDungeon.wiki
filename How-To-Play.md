@@ -15,9 +15,6 @@ Encounters are fought in rounds.
 2. On each turn, you will be presented with your options.
 3. After each character takes their turn, the round ends and the next round begins at the top of the initiative order.
 
-> [!NOTE]
-> Initiative did not make the feature cut and will be implemented later.
-
 > [!IMPORTANT]
 > Damage is calculated and resolved immediately. When a creature's health drops to 0, they fall down and
 > are removed from combat. If the player's health drops to 0, they fall down and the game is over.

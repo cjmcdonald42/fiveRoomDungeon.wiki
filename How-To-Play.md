@@ -16,9 +16,8 @@ Encounters are fought in rounds.
 3. After each character takes their turn, the round ends and the next round begins at the top of the initiative order.
 
 > [!IMPORTANT]
-> Damage is calculated and resolved immediately. When a character's health drops to 0, they fall down and
-> are removed from combat. \
-> If the player's health drops to 0, the game is over.
+> Damage is calculated and resolved immediately. When a creature's health drops to 0, they fall down and
+> are removed from combat. If the player's health drops to 0, they fall down and the game is over.
 
 
 ---

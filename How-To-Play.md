@@ -4,6 +4,8 @@
 Each turn you will be offered several options based on items and skills you have available to you. Some skills are
 based on your [[ancestry|Ancestries]] or [[class|Classes]], others require you to have certain items in your inventory,
 such as a potion or torch.
+>[!NOTE]
+> All menus present options as capitol letters for clarity. You may enter your choices as capitol or lower case.
 
 ### Skills
 Some challenges will require a skill check. This is a d20 + your [[ability score|Ability-Scores]] bonus. You will have

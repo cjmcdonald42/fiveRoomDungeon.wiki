@@ -13,9 +13,6 @@ The FoulFest Caves is a text-based, RPG experience for one player written in Pyt
 coding and game design experience based on Johann Four's Five-Room-Dungeon design model[^1] and counts toward
 three hours of Work-Based Learning.
 
-[My Planning Document](https://docs.google.com/document/d/117K5kjs5ixuQN05qk_veW_xpReAsEUQ9I5TMaGUTZV8/edit?usp=sharing) \
-[Our Grading Rubric](https://docs.google.com/document/d/1ho-UYDApsIDD0XwGK1W6wOfk0O67QbxxrstdP1Olow0/edit?usp=sharing)
-
 
 ---
 [[Up next: Character Creation|Character-Creation]]

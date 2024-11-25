@@ -6,3 +6,4 @@
    - [[Backgrounds]]
    - [[Classes]]
 3. [[How to play|How-To-Play]]
+4. [[Inspiration]]

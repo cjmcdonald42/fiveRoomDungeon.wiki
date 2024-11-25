@@ -14,8 +14,8 @@ listed in the footer, below. \
 Contribution guidelines can be found in this repository's
 [README.md](https://github.com/cjmcdonald42/fiveRoomDungeon/blob/main/docs/README.md) file.
 
-![Paizo Logo](https://github.com/cjmcdonald42/fiveRoomDungeon/blob/main/assets/paizo.png)
 ![Pathfinder Logo](https://github.com/cjmcdonald42/fiveRoomDungeon/blob/main/assets/2E-Logo150.png)
+![Paizo Logo](https://github.com/cjmcdonald42/fiveRoomDungeon/blob/main/assets/paizo.png)
 
 
 ---

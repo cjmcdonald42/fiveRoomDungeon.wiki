@@ -20,6 +20,19 @@ Encounters are fought in rounds.
 > are removed from combat. \
 > If the player's health drops to 0, the game is over.
 
+### Inspiration
+The mechanics and rules of this game are loosely based on the Remastered Second Edition of the
+[Pathfinder Roleplaying Game](https://paizo.com/pathfinder) published by
+[Paizo, Inc](https://paizo.com/paizo/about) and shared under the
+[Open RPG Creative license](https://paizo.com/orclicense).
+
+### Contribution Guidelines
+Educational materials for this assignment and contribution guidelines can be found in this repository's
+[README.md](https://github.com/cjmcdonald42/fiveRoomDungeon/blob/main/docs/README.md) file.
+
+![Paizo Logo](https://github.com/cjmcdonald42/fiveRoomDungeon/blob/main/assets/paizo.png)
+![Pathfinder Logo](https://github.com/cjmcdonald42/fiveRoomDungeon/blob/main/assets/2E-Logo150.png)
+
 
 ---
 [[Return to Character Creation|Character-Creation]] \

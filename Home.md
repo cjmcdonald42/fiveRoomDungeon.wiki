@@ -1,7 +1,7 @@
 ## The Foulfest Caves
 A Five Room Dungeon written by Charles J McDonald, cmcdonald@woonsocketschool.com
 
-> _Come, young adventurer, sit closer and I will tell you of the Foulfest Caves._ \
+> _Come, young adventurer, sit and I will tell you of the Foulfest Caves._ \
 Traveling merchants often describe seeing caves in the cliffs south of town as they ride up from the village of
 Honeywood. The pass along the shore is the fastest route but those caves are the reason they want to reach the town
 gates before dark. The caves exude a dark, foreboding feeling that sends a shiver up one’s spine just thinking about

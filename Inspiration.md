@@ -6,7 +6,7 @@ The mechanics and rules of this game are loosely based on the Remastered Second 
 
 ### Educational Materials
 Educational materials, lesson plans, and standards are available upon request from Chuck using the email address
-listed in the footer, below.
+listed in the footer, below. \
 [My Planning Document](https://docs.google.com/document/d/117K5kjs5ixuQN05qk_veW_xpReAsEUQ9I5TMaGUTZV8/edit?usp=sharing) \
 [Our Grading Rubric](https://docs.google.com/document/d/1ho-UYDApsIDD0XwGK1W6wOfk0O67QbxxrstdP1Olow0/edit?usp=sharing)
 
